@@ -1,0 +1,60 @@
+# ==========================================
+# SECURE CREDENTIALS (NEVER COMMITTED)
+# ==========================================
+# Explicitly block all variations of environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+
+# Block any private security keys/certificates
+*.pem
+*.key
+*.cert
+
+# ==========================================
+# PYTHON & CONDA ENVIRONMENT FILTERS
+# ==========================================
+# WebSockets and live streams generate heavy cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Conda environments and local virtual environments
+.conda/
+env/
+venv/
+ENV/
+bin/
+lib/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+
+# ==========================================
+# IDE & OS SPECIFIC JUNK
+# ==========================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# NODE / JAVASCRIPT ARCHITECTURE
+# (Kept from your original in case you have a web dashboard UI)
+# ==========================================
+node_modules/
+/.pnp
+.pnp.*
+.yarn/*
+/.next/
+/out/
+/build
+.vercel
